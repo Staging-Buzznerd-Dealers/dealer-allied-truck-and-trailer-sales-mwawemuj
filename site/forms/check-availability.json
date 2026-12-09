@@ -73,10 +73,12 @@
       "name": "Default",
       "logic": "AND",
       "rules": [],
-      "targetType": "role",
+      "targetType": "email",
       "roleId": "salesperson",
-      "scopeMode": "dynamic"
+      "scopeMode": "dynamic",
+      "email": "jfsellers21@hotmail.com,ash@buzznerd.com",
+      "contactName": "Jeff Sellers"
     }
   ],
-  "updatedAt": "2026-12-09T17:38:57.225Z"
+  "updatedAt": "2026-12-09T17:40:31.009Z"
 }
